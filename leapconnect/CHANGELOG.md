@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.0
+
+- Upgrade to LeapConnect v0.15.0
+
 ## 0.14.0
 
 - Upgrade to LeapConnect v0.14.0
